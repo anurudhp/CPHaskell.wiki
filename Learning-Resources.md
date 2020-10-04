@@ -11,3 +11,4 @@ Some resources that people have suggested but I haven't tried yet:
 - [What I Wish I Knew When Learning Haskell - Stephen Diehl](http://dev.stephendiehl.com/hask/)
 - Pearls of Functional Algorithm Design - Richard Bird
 - Haskell Programming from First Principles - Christoph Allen and Julie Moronuki
+- [Edward Kmett](https://github.com/ekmett) - He writes a lot of Haskell xD
