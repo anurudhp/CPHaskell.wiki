@@ -1,1 +1,1 @@
-Welcome to the CPHaskell wiki!
+Welcome to my CPHaskell wiki!
