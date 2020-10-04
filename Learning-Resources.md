@@ -12,3 +12,4 @@ Some resources that people have suggested but I haven't tried yet:
 - Pearls of Functional Algorithm Design - Richard Bird
 - Haskell Programming from First Principles - Christoph Allen and Julie Moronuki
 - [Edward Kmett](https://github.com/ekmett) - He writes a lot of Haskell xD
+- [Typeclassopedia - Brent Yorgey](http://wiki.haskell.org/Typeclassopedia)
