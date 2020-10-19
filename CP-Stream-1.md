@@ -1,1 +1,7 @@
-<iframe src="https://docs.google.com/forms/d/e/1FAIpQLScwxElKAgjUp215indKB5oqzb496ehEjQPOH1MSDYPKL5yeGw/viewform?embedded=true" width="640" height="1272" frameborder="0" marginheight="0" marginwidth="0">Loading</iframe>
+Info
+----
+**Date** Wednesday, 21-10-2020  
+**Time** 9:00 PM IST  
+**Venue** Teams - Programming Club Group  
+
+[Suggest Problems Here!](https://forms.gle/xQtFxXiX75QLPqwp7)
