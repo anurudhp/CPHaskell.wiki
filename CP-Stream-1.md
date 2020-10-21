@@ -12,20 +12,20 @@ Problems
 --------
 
 ### Basic
-https://codeforces.com/contest/1328/problem/A
-https://codeforces.com/contest/1327/problem/A
-https://codeforces.com/contest/1426/problem/A
+1. https://codeforces.com/contest/1328/problem/A
+1. https://codeforces.com/contest/1327/problem/A
+1. https://codeforces.com/contest/1426/problem/A
 
 ### Easy
-https://codeforces.com/contest/1399/problem/A
-https://codeforces.com/contest/1399/problem/B
-https://atcoder.jp/contests/abc125/tasks/abc125_b
-https://atcoder.jp/contests/abc159/tasks/abc159_a
+1. https://codeforces.com/contest/1399/problem/A
+1. https://codeforces.com/contest/1399/problem/B
+1. https://atcoder.jp/contests/abc125/tasks/abc125_b
+1. https://atcoder.jp/contests/abc159/tasks/abc159_a
 
 ### Tricky
-https://codeforces.com/contest/1327/problem/E
-https://atcoder.jp/contests/abc125/tasks/abc125_c
-https://cses.fi/problemset/task/1068/
+1. https://codeforces.com/contest/1327/problem/E
+1. https://atcoder.jp/contests/abc125/tasks/abc125_c
+1. https://cses.fi/problemset/task/1068/
 
 FAQ
 ---
