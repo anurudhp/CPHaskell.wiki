@@ -12,6 +12,9 @@ Problems
 --------
 
 ### Basic
+1. https://codeforces.com/contest/4/problem/A
+1. https://codeforces.com/contest/1/problem/A
+1. https://codeforces.com/contest/71/problem/A
 1. https://codeforces.com/contest/1328/problem/A
 1. https://codeforces.com/contest/1327/problem/A
 1. https://codeforces.com/contest/1426/problem/A
