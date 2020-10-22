@@ -1,13 +1,3 @@
-Info
-----
-**Date:** Wednesday, 21-10-2020  
-**Time:** 9:00 PM IST  
-**Venue:** Teams - Programming Club Group  
-
-**About:** I'll be discussing some basic problems and solving them in Haskell, the Haskell way.
-
-[Suggest Problems Here!](https://forms.gle/xQtFxXiX75QLPqwp7)
-
 Problems
 --------
 
@@ -29,6 +19,14 @@ Problems
 1. https://codeforces.com/contest/1327/problem/E ([solution](https://github.com/anurudhp/CPHaskell/blob/master/contests/codeforces/1327/e.hs))
 1. https://atcoder.jp/contests/abc125/tasks/abc125_c ([solution](https://github.com/anurudhp/CPHaskell/blob/master/contests/atcoder/abc125/c.hs))
 1. https://cses.fi/problemset/task/1068/ ([solution](https://github.com/anurudhp/CPHaskell/blob/master/contests/cses/1068.hs))
+
+Info
+----
+**Date:** Wednesday, 21-10-2020  
+**Time:** 9:00 PM IST  
+**Venue:** Teams - Programming Club Group  
+
+**About:** I'll be discussing some basic problems and solving them in Haskell, the Haskell way.
 
 FAQ
 ---
