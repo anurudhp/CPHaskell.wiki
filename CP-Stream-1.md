@@ -26,7 +26,8 @@ Info
 **Time:** 9:00 PM IST  
 **Venue:** Teams - Programming Club Group  
 
-**About:** I'll be discussing some basic problems and solving them in Haskell, the Haskell way.
+**About:** I'll be discussing some basic problems and solving them in Haskell, the Haskell way.  
+[Recording](https://www.youtube.com/watch?v=nL2hOKrKCvc)
 
 FAQ
 ---
