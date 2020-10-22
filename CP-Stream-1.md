@@ -12,23 +12,23 @@ Problems
 --------
 
 ### Basic
-1. https://codeforces.com/contest/4/problem/A
+1. https://codeforces.com/contest/4/problem/A ([solution](https://codeforces.com/contest/4/submission/96288749))
 1. https://codeforces.com/contest/1/problem/A
 1. https://codeforces.com/contest/71/problem/A
-1. https://codeforces.com/contest/1328/problem/A
-1. https://codeforces.com/contest/1327/problem/A
-1. https://codeforces.com/contest/1426/problem/A
+1. https://codeforces.com/contest/1328/problem/A ([solution](https://github.com/anurudhp/CPHaskell/blob/master/contests/codeforces/1328/a.hs))
+1. https://codeforces.com/contest/1327/problem/A ([solution](https://github.com/anurudhp/CPHaskell/blob/master/contests/codeforces/1327/a.hs))
+1. https://codeforces.com/contest/1426/problem/A ([solution](https://github.com/anurudhp/CPHaskell/blob/master/contests/codeforces/1426/a.hs))
 
 ### Easy
-1. https://codeforces.com/contest/1399/problem/A
-1. https://codeforces.com/contest/1399/problem/B
-1. https://atcoder.jp/contests/abc125/tasks/abc125_b
-1. https://atcoder.jp/contests/abc159/tasks/abc159_a
+1. https://codeforces.com/contest/1399/problem/A ([solution](https://github.com/anurudhp/CPHaskell/blob/master/contests/codeforces/1399/a.hs))
+1. https://codeforces.com/contest/1399/problem/B ([solution](https://github.com/anurudhp/CPHaskell/blob/master/contests/codeforces/1399/b.hs))
+1. https://atcoder.jp/contests/abc125/tasks/abc125_b ([solution](https://github.com/anurudhp/CPHaskell/blob/master/contests/atcoder/abc125/b.hs))
+1. https://atcoder.jp/contests/abc159/tasks/abc159_a ([solution](https://github.com/anurudhp/CPHaskell/blob/master/contests/atcoder/abc159/a.hs))
 
 ### Tricky
-1. https://codeforces.com/contest/1327/problem/E
-1. https://atcoder.jp/contests/abc125/tasks/abc125_c
-1. https://cses.fi/problemset/task/1068/
+1. https://codeforces.com/contest/1327/problem/E ([solution](https://github.com/anurudhp/CPHaskell/blob/master/contests/codeforces/1327/e.hs))
+1. https://atcoder.jp/contests/abc125/tasks/abc125_c ([solution](https://github.com/anurudhp/CPHaskell/blob/master/contests/atcoder/abc125/c.hs))
+1. https://cses.fi/problemset/task/1068/ ([solution](https://github.com/anurudhp/CPHaskell/blob/master/contests/cses/1068.hs))
 
 FAQ
 ---
