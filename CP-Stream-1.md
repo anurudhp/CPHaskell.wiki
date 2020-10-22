@@ -13,8 +13,8 @@ Problems
 
 ### Basic
 1. https://codeforces.com/contest/4/problem/A ([solution](https://codeforces.com/contest/4/submission/96288749))
-1. https://codeforces.com/contest/1/problem/A
-1. https://codeforces.com/contest/71/problem/A
+1. https://codeforces.com/contest/1/problem/A ([solution](https://github.com/anurudhp/CPHaskell/blob/master/teaching/stream-1/1A.hs))
+1. https://codeforces.com/contest/71/problem/A ([solution](https://github.com/anurudhp/CPHaskell/blob/master/teaching/stream-1/71A.hs))
 1. https://codeforces.com/contest/1328/problem/A ([solution](https://github.com/anurudhp/CPHaskell/blob/master/contests/codeforces/1328/a.hs))
 1. https://codeforces.com/contest/1327/problem/A ([solution](https://github.com/anurudhp/CPHaskell/blob/master/contests/codeforces/1327/a.hs))
 1. https://codeforces.com/contest/1426/problem/A ([solution](https://github.com/anurudhp/CPHaskell/blob/master/contests/codeforces/1426/a.hs))
