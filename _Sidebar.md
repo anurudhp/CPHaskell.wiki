@@ -2,4 +2,5 @@
 
 **[Setting Up Haskell](https://github.com/anurudhp/CPHaskell/wiki/1.-Setup)**  
 **[Resources](https://github.com/anurudhp/CPHaskell/wiki/2.-Learning-Resources)**  
+**[CP Blog](https://anurudhp.github.io/CPHaskell/)**
 
